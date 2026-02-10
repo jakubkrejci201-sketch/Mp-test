@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><title>MP Test</title></head>
+<body>
+<h2>Test Městská policie</h2>
+<form id=f>
+1. Kdo zřizuje MP?<br>
+<input type=radio name=q1 value=1>Obec<br>
+<input type=radio name=q1 value=0>PČR<br><br>
+2. Kdy může strážník požadovat totožnost?<br>
+<input type=radio name=q2 value=1>V zákonem daných případech<br>
+<input type=radio name=q2 value=0>Nikdy<br><br>
+3. Jak se má chovat strážník k agresivní osobě?<br>
+<input type=radio name=q3 value=1>Klidně a profesionálně<br>
+<input type=radio name=q3 value=0>Agresivně<br><br>
+<button type=button onclick=v()>Vyhodnotit</button>
+</form>
+<p id=r></p>
+<script>
+function v(){let s=0;document.querySelectorAll("input:checked").forEach(a=>s+=+a.value);
+r.innerText="Skóre: "+s+"/3";}
+</script>
+</body></html>
